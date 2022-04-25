@@ -1,7 +1,6 @@
-### Current enemies include two types of enemies:
-* Normal enemies
-1. Zone one
-# [The Graveyard](https://github.com/Owenm05/Grimm-Tales/wiki/Graveyard)
+Current enemies include two types of enemies normal enemies and bosses
+## Zones
+[The Graveyard](https://github.com/Owenm05/Grimm-Tales/wiki/Graveyard)
 
 ***
 *Bosses
