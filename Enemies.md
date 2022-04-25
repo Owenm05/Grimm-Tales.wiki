@@ -3,5 +3,5 @@ Current enemies include two types of enemies normal enemies and bosses
 [The Graveyard](https://github.com/Owenm05/Grimm-Tales/wiki/Graveyard)
 
 ***
-*Bosses
+## Bosses
 1. Goblin King
